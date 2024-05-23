@@ -1,0 +1,14 @@
+<html>
+<body>
+<!--StartFragment--><p id="h_01HHVK408QVMKJMQ61RB7YC8K0" style="box-sizing: border-box; color: rgb(51, 51, 51); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(209, 209, 209, 0.1); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">2.38.17</p>
+Fix: inviting | Invitations failed at entering text step with  "Cannot enter inviting message" error
+-- | --
+Fix: Sent invites canceler | Linked Helper could not correctly recognize the time invitations were sent when interface was in Ukrainian.
+Fix: linking | Updated LinkedIn post page caused issues with liking articles.
+Fix: error pop-up | In some cases, "Failed to write cache to data layer storage" error appeared.
+Fix: scraping Skills | Linked Helper did not scrape skills from profiles in Recruiter platform.
+Improvement: Global Check for replies | When searching for replies, Linked Helper analyzes all messages it met when searching for replies on the Messaging page, and profiles in other active campaigns are updated as well.
+
+<p style="box-sizing: border-box; color: rgb(51, 51, 51); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(209, 209, 209, 0.1); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"> </p><!--EndFragment-->
+</body>
+</html>
